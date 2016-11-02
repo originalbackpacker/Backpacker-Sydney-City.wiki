@@ -1,0 +1,1 @@
+Wanna experience backpacker accommodation? Plan a trip to Sydney and book your stay at Original Backpackers to experience a new experience. **[Original Backpackers](http://originalbackpackers.com.au/our-story)** is a family owned backpacker hostel in Sydney. We offer a variety of room types to suit any backpacker budget with all facilities and amenities at the best prices
