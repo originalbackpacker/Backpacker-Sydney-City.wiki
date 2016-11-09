@@ -1,0 +1,1 @@
+Have a quick tour of our excellent facilities we provide to our customers. Just surf through huge [New Year Countdown Sydney](http://originalbackpackers.com.au/gallery) and you will feel the service we provide.
